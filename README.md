@@ -2,7 +2,7 @@
 
 Learning who I am by unlearning what I'm not.
 
-Currently exploring the fundamentals of AI and machine learning, where logic meets creativity.
+Currently exploring the fundamentals of AI and machine learning.
 
 ### Focus Areas
 - Natural Language Processing
@@ -22,4 +22,3 @@ When I'm not training models, I'm reading, writing, and exploring art & design. 
 
 
 
-*Walking the edge between reason and ruin*
